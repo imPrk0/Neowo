@@ -25,7 +25,7 @@ const isHome = computed(() => frontmatter.value.layout === 'marketing-home');
 const isDownload = computed(() => frontmatter.value.layout === 'marketing-download');
 const siteUrl = (path: string) => withBase(`${locale.value.prefix}/${path}`);
 const footerGroups = computed(() => {
-    const { product, nav, docs, footer, license } = copy.value;
+    const { product, nav, docs, footer } = copy.value;
     const repository = theme.value.repositoryUrl;
     return [
         {
@@ -60,7 +60,7 @@ const footerGroups = computed(() => {
             title: footer.legal,
             links: [
                 { label: nav.privacy, href: siteUrl('privacy') },
-                ...(repository ? [{ label: license, href: `${repository}/blob/HEAD/LICENSE` }] : [])
+                ...(repository ? [{ label: footer.license, href: `${repository}/blob/HEAD/LICENSE` }] : [])
             ]
         }
     ];
@@ -148,12 +148,11 @@ const footerGroups = computed(() => {
 
                 <div class="site-footer-bottom">
                     <p>
-                        Copyright&nbsp;&copy;&nbsp;2026-{{ new Date().getFullYear() }}&nbsp;<a
-                            href="https://www.neowoapp.com"
-                            >Neowo</a
-                        >&nbsp;All&nbsp;Rights&nbsp;Reserved.
+                        Copyright&nbsp;&copy;&nbsp;2026-{{ new Date().getFullYear() }}
+                        <a href="https://www.neowoapp.com">Neowo</a>&nbsp;All&nbsp;Rights&nbsp;Reserved.
                     </p>
 
+                    <slot name="footer-settings" />
                     <VPSocialLinks class="site-footer-socials" :links="theme.socialLinks" />
                 </div>
             </div>
