@@ -4,7 +4,7 @@ packages:
 
 catalog:
   '@playwright/test': 1.65.2
-  '@types/node': 24.10.1
+  '@types/node': 26.6.11
   '@vitejs/plugin-vue': 6.1.1
   '@vue/test-utils': 2.6.0
   dependency-cruiser: 18.9.0
