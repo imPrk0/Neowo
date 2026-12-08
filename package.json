@@ -21,7 +21,7 @@
         "typecheck": "node scripts/turbo.mjs typecheck",
         "check:boundaries": "node scripts/check-boundaries.mjs",
         "check": "pnpm format:check && pnpm lint && pnpm typecheck && pnpm check:boundaries",
-        "test": "node scripts/turbo.mjs build --filter=@neowo/desktop^... && vitest run",
+        "test": "node scripts/turbo.mjs build \"--filter=@neowo/desktop^...\" && vitest run",
         "test:e2e": "node scripts/turbo.mjs build --filter=@neowo/desktop && playwright test",
         "build": "node scripts/turbo.mjs build",
         "build:native": "cargo +stable build --locked --manifest-path native/Cargo.toml",
