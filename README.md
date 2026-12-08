@@ -1,4 +1,6 @@
-<center><img src="./Neowo.svg" alt="Neowo" width="96" height="96" /></center>
+<p align="center">
+    <img src="./Neowo.svg" alt="Neowo" width="96" height="96" />
+</p>
 
 <h1 align="center">Neowo</h1>
 
