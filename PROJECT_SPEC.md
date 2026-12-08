@@ -13,7 +13,7 @@ The open-source desktop core remains free. Optional paid cloud services may be i
 - Keep core workflows that do not inherently need remote endpoints fully usable offline. Core desktop features require neither an account nor a cloud service.
 - Give users control of their data, including import, export, backup, and deletion. Organize projects as Workspace → Project → Collection → Folder → Request.
 - Keep project files Git-friendly. Use Git as the first team collaboration mechanism and plan built-in Git operations. Cloud sync and live collaboration remain optional.
-- Collect no user telemetry. Upload project data only with user authorization. Exclude advertising and dark patterns. Install updates only with user consent.
+- Collect no desktop app telemetry. The public website and documentation may use optional audience analytics after the visitor gives consent. Upload project data only with user authorization. Exclude advertising and dark patterns. Install updates only with user consent.
 - Keep AI optional. Support user-provided credentials and local models without tying the product to a single provider. Disabling AI leaves core workflows available.
 - Send only authorized, necessary data to a provider the user explicitly configured. Redact sensitive content by default. Scope agent execution to granted permissions and require approval for sensitive operations.
 - Keep the open-source core open regardless of future monetization. Publish source without bytecode protection.

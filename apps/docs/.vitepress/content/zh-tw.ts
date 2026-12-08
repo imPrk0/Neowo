@@ -26,6 +26,14 @@ export default {
         closeLanguages: '關閉語言選擇',
         skip: '跳至內容'
     },
+    cookies: {
+        settings: 'Cookie 設定',
+        title: '分析 Cookie',
+        description: '經你同意後，我們會使用 Google Analytics 瞭解官網與文件的瀏覽情況。',
+        reject: '拒絕分析',
+        accept: '允許分析',
+        close: '關閉'
+    },
     appearance: {
         label: '外觀',
         auto: '跟隨系統',
@@ -64,6 +72,7 @@ export default {
     sourcePolicy: '閱讀儲存庫中的完整行為準則',
     product: '產品',
     footer: {
+        license: 'MIT 授權',
         features: '功能',
         resources: '資源',
         community: '社群',

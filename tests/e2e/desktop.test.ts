@@ -193,7 +193,11 @@ test('request workbench imports a collection, checks its response and exports it
             await expect(page.locator('.request-tab .method-mark')).toHaveText('DEL');
             await methodPicker.click();
             await getMethod.click();
-            await expect(page.locator('.brand-mark .icon-ui')).toHaveCSS('mask-image', /^url\(/);
+            const brandMark = page.locator('img.brand-mark');
+            await expect(brandMark).toBeVisible();
+            await expect
+                .poll(() => brandMark.evaluate((image: HTMLImageElement) => image.naturalWidth))
+                .toBeGreaterThan(0);
             const navigation = page.getByRole('navigation', { name: 'Workspace navigation' });
             const layout = await page
                 .locator('.desktop-body')

@@ -26,6 +26,14 @@ export default {
         closeLanguages: '关闭语言选择',
         skip: '跳至内容'
     },
+    cookies: {
+        settings: 'Cookie 设置',
+        title: '分析 Cookie',
+        description: '经你同意后，我们使用 Google Analytics 了解官网和文档的访问情况。',
+        reject: '拒绝分析',
+        accept: '允许分析',
+        close: '关闭'
+    },
     appearance: {
         label: '外观',
         auto: '跟随系统',
@@ -64,6 +72,7 @@ export default {
     sourcePolicy: '阅读仓库中的完整行为准则',
     product: '产品',
     footer: {
+        license: 'MIT 许可证',
         features: '功能',
         resources: '资源',
         community: '社区',
