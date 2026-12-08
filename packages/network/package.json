@@ -18,5 +18,8 @@
     "dependencies": {
         "@neowo/core": "workspace:*",
         "undici": "catalog:"
+    },
+    "devDependencies": {
+        "typescript": "catalog:"
     }
 }

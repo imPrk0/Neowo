@@ -33,6 +33,11 @@ catalog:
   vite-plugin-electron: 1.2.0
   vue-router: 4.6.5
 
+catalogs:
+  # Vue type checking and ESLint still require the TypeScript 6 JavaScript API.
+  typescript-api:
+    typescript: 6.0.3
+
 allowBuilds:
   # Sass uses the platform watcher package without building it from source.
   '@parcel/watcher': false
