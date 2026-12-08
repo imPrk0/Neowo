@@ -14,5 +14,8 @@
         "build": "tsc",
         "dev": "tsc --watch --preserveWatchOutput",
         "typecheck": "tsc --noEmit"
+    },
+    "devDependencies": {
+        "typescript": "catalog:"
     }
 }

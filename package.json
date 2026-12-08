@@ -39,7 +39,7 @@
         "lefthook": "catalog:",
         "prettier": "catalog:",
         "turbo": "catalog:",
-        "typescript": "catalog:",
+        "typescript": "catalog:typescript-api",
         "typescript-eslint": "catalog:",
         "vite": "catalog:",
         "vitest": "catalog:",

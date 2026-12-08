@@ -15,7 +15,7 @@ catalog:
   lefthook: 2.3.1
   prettier: 3.10.2
   turbo: 2.11.14
-  typescript: 6.0.3
+  typescript: 7.0.2
   typescript-eslint: 8.74.0
   undici: 8.14.1
   vite: 8.4.1
@@ -32,6 +32,11 @@ catalog:
   unocss: 66.14.0
   vite-plugin-electron: 1.2.0
   vue-router: 5.6.1
+
+catalogs:
+  # Vue type checking and ESLint still require the TypeScript 6 JavaScript API.
+  typescript-api:
+    typescript: 6.0.3
 
 allowBuilds:
   # Sass uses the platform watcher package without building it from source.
