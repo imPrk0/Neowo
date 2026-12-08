@@ -26,6 +26,15 @@ export default {
         closeLanguages: '言語選択を閉じる',
         skip: '本文へ移動'
     },
+    cookies: {
+        settings: 'Cookie 設定',
+        title: 'アクセス解析 Cookie',
+        description:
+            '同意いただいた場合に、Google Analytics を使ってウェブサイトとドキュメントの利用状況を把握します。',
+        reject: '解析を拒否',
+        accept: '解析を許可',
+        close: '閉じる'
+    },
     appearance: {
         label: '外観',
         auto: 'システム設定に従う',
@@ -67,6 +76,7 @@ export default {
     sourcePolicy: 'リポジトリの行動規範を読む',
     product: '製品',
     footer: {
+        license: 'MIT ライセンス',
         features: '機能',
         resources: 'リソース',
         community: 'コミュニティ',

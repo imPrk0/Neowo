@@ -8,7 +8,20 @@ Neowo is designed to keep API work on your device and give you control over when
 
 ## This website
 
-The Neowo website and documentation do not embed analytics, advertising, or tracking scripts. Theme preferences are stored in your browser. Links to GitHub open a separate service with its own privacy practices.
+Theme and language preferences and your Cookie settings are stored in your browser. GitHub is a separate service with its own privacy practices.
+
+## Analytics and cookies
+
+With your consent, the Neowo website and documentation use Google Analytics 4 (measurement ID `G-LN1KEBH4RC`) to understand which pages people visit. Google receives page paths and titles, navigation and session information, and technical information about your browser and device.
+
+| Cookie       | Purpose                              | Lifetime       |
+| ------------ | ------------------------------------ | -------------- |
+| `neowo_ga`   | Distinguishes browsers across visits | Up to 180 days |
+| `neowo_ga_*` | Maintains analytics session state    | Up to 180 days |
+
+Choose **Reject analytics** to browse without Google Analytics. You can change or withdraw your choice at any time using [Cookie settings](#cookie-settings) in the footer. Withdrawing stops future analytics collection and removes these cookies from your browser. The site stores your choice locally until you change it or clear your site data.
+
+Google processes analytics data under its [Privacy Policy](https://policies.google.com/privacy). See [how Google uses information from sites that use its services](https://policies.google.com/technologies/partner-sites).
 
 ## Desktop app
 
