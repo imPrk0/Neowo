@@ -1,0 +1,19 @@
+{
+    "name": "@neowo/docs",
+    "version": "0.1.0",
+    "private": true,
+    "license": "MIT",
+    "type": "module",
+    "scripts": {
+        "dev": "vitepress dev --strictPort",
+        "build": "vitepress build",
+        "typecheck": "vue-tsc --noEmit"
+    },
+    "devDependencies": {
+        "@types/node": "catalog:",
+        "unocss": "catalog:",
+        "vitepress": "catalog:",
+        "vue": "catalog:",
+        "vue-tsc": "catalog:"
+    }
+}

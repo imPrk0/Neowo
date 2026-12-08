@@ -1,0 +1,101 @@
+:root,
+:root * {
+    scrollbar-width: none;
+}
+
+:root::-webkit-scrollbar,
+:root *::-webkit-scrollbar {
+    display: none;
+}
+
+:root {
+    color-scheme: light;
+    --background: #fafafa;
+    --foreground: #161623;
+    --card: #ffffff;
+    --muted: #f0f0f4;
+    --muted-foreground: #58596e;
+    --border: #dedfe8;
+    --primary: #5144d2;
+    --primary-hover: #4134b5;
+    --primary-foreground: #ffffff;
+    --ring: #6050ec;
+    --accent: #eeebff;
+    --radius: 0.625rem;
+    --latin-fonts: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, 'Segoe UI', Roboto, Arial;
+    --vp-font-family-base: var(--latin-fonts), sans-serif;
+    --heading-weight: 600;
+    --heading-tracking: -0.016em;
+    --heading-leading: 1.08;
+    --prose-leading: 1.58;
+    --hero-title-size: clamp(2.75rem, 7vw, 5.5rem);
+    --vp-c-bg: var(--background);
+    --vp-c-bg-alt: var(--muted);
+    --vp-c-bg-elv: var(--card);
+    --vp-c-bg-soft: var(--muted);
+    --vp-c-text-1: var(--foreground);
+    --vp-c-text-2: var(--muted-foreground);
+    --vp-c-text-3: var(--muted-foreground);
+    --vp-c-border: var(--border);
+    --vp-c-divider: var(--border);
+    --vp-c-gutter: var(--border);
+    --vp-c-brand-1: var(--primary);
+    --vp-c-brand-2: var(--primary-hover);
+    --vp-c-brand-3: var(--primary);
+    --vp-c-brand-soft: var(--accent);
+    --vp-nav-bg-color: var(--card);
+    --vp-sidebar-bg-color: var(--background);
+}
+
+:where([lang]):lang(zh-TW) {
+    --vp-font-family-base:
+        var(--latin-fonts), 'PingFang TC', 'Microsoft JhengHei', 'Noto Sans CJK TC', 'Noto Sans TC', sans-serif;
+}
+
+:where([lang]):lang(zh-CN) {
+    --vp-font-family-base:
+        var(--latin-fonts), 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC',
+        sans-serif;
+}
+
+:where([lang]):lang(ja-JP) {
+    --vp-font-family-base:
+        var(--latin-fonts), 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', 'Yu Gothic', Meiryo,
+        'Noto Sans CJK JP', 'Noto Sans JP', sans-serif;
+}
+
+:root:is(:lang(zh-TW), :lang(zh-CN), :lang(ja-JP)) {
+    --heading-tracking: normal;
+    --heading-leading: 1.17;
+    --prose-leading: 1.7;
+    --hero-title-size: clamp(2.25rem, 6vw, 4.5rem);
+    line-break: strict;
+}
+
+:where([lang]:not(html)) {
+    font-family: var(--vp-font-family-base);
+}
+
+.dark {
+    color-scheme: dark;
+    --background: #13131a;
+    --foreground: #f6f5fd;
+    --card: #191923;
+    --muted: #232330;
+    --muted-foreground: #b2b1c4;
+    --border: #343445;
+    --primary: #b5abff;
+    --primary-hover: #ccc5ff;
+    --primary-foreground: #1c143b;
+    --ring: #b5abff;
+    --accent: #282246;
+}
+
+::view-transition {
+    pointer-events: none;
+}
+
+::view-transition-group(root) {
+    animation-duration: 240ms;
+    animation-timing-function: ease-in-out;
+}

@@ -1,0 +1,21 @@
+{
+    "name": "@neowo/i18n",
+    "version": "0.1.0",
+    "private": true,
+    "license": "MIT",
+    "type": "module",
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "import": "./dist/index.js"
+        }
+    },
+    "scripts": {
+        "build": "tsc",
+        "dev": "tsc --watch --preserveWatchOutput",
+        "typecheck": "tsc --noEmit"
+    },
+    "dependencies": {
+        "@neowo/utils": "workspace:*"
+    }
+}

@@ -1,0 +1,12 @@
+{
+    "tabWidth": 4,
+    "singleQuote": true,
+    "semi": true,
+    "trailingComma": "none",
+    "printWidth": 120,
+    "endOfLine": "lf",
+    "overrides": [
+        { "files": ["*.yml", "*.yaml"], "options": { "tabWidth": 2 } },
+        { "files": "apps/desktop/src/**/*.vue", "options": { "htmlWhitespaceSensitivity": "ignore" } }
+    ]
+}

@@ -1,0 +1,56 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  DO_NOT_TRACK: '1'
+  ELECTRON_NO_TELEMETRY: '1'
+
+jobs:
+  verify:
+    strategy:
+      fail-fast: false
+      matrix:
+        runner: [macos-15, windows-2025, ubuntu-24.04]
+    runs-on: ${{ matrix.runner }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version-file: .node-version
+      - run: corepack enable pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm check
+      - run: pnpm test
+      - run: pnpm build
+      - name: Audit workspace dependencies
+        if: runner.os == 'Linux'
+        run: pnpm audit --audit-level high
+      - name: Install Electron
+        run: pnpm --filter @neowo/desktop exec install-electron --no
+      - name: Enable Electron system sandbox
+        if: runner.os == 'Linux'
+        shell: bash
+        run: |
+          electron_path="$(node -p 'require("./apps/desktop/node_modules/electron")')"
+          helper="$(dirname "$electron_path")/chrome-sandbox"
+          sudo chown root:root "$helper"
+          sudo chmod 4755 "$helper"
+      - if: runner.os == 'Linux'
+        run: xvfb-run -a pnpm test:e2e
+      - if: runner.os != 'Linux'
+        run: pnpm test:e2e
+      - run: rustup toolchain install stable --profile minimal --component rustfmt --component clippy
+      - run: cargo +stable fmt --all --manifest-path native/Cargo.toml -- --check
+      - run: cargo +stable clippy --locked --workspace --all-targets --manifest-path native/Cargo.toml -- -D warnings
+      - run: cargo +stable test --locked --workspace --manifest-path native/Cargo.toml

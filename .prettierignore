@@ -1,0 +1,19 @@
+.git/
+.idea/
+dist/
+out/
+release/
+coverage/
+.turbo/
+**/.vitepress/cache/
+native/target/
+playwright-report/
+test-results/
+pnpm-lock.yaml
+
+# Existing repository governance documents are maintained independently.
+AGENTS.md
+ARCHITECTURE.md
+BOOTSTRAP.md
+CODE_OF_CONDUCT.md
+PROJECT_SPEC.md

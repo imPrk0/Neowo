@@ -1,0 +1,50 @@
+{
+    "name": "neowo",
+    "version": "0.1.0",
+    "private": true,
+    "license": "MIT",
+    "type": "module",
+    "engines": {
+        "node": "24.18.0"
+    },
+    "packageManager": "pnpm@12.26.0",
+    "scripts": {
+        "setup": "node scripts/setup.mjs",
+        "doctor": "node scripts/doctor.mjs",
+        "dev": "node scripts/dev.mjs",
+        "dev:desktop": "node scripts/dev.mjs desktop",
+        "dev:docs": "node scripts/dev.mjs docs",
+        "mock": "node --env-file-if-exists=.env scripts/mock-server.mjs",
+        "format": "prettier --write .",
+        "format:check": "prettier --check .",
+        "lint": "eslint . --max-warnings=0",
+        "typecheck": "node scripts/turbo.mjs typecheck",
+        "check:boundaries": "node scripts/check-boundaries.mjs",
+        "check": "pnpm format:check && pnpm lint && pnpm typecheck && pnpm check:boundaries",
+        "test": "node scripts/turbo.mjs build --filter=@neowo/desktop^... && vitest run",
+        "test:e2e": "node scripts/turbo.mjs build --filter=@neowo/desktop && playwright test",
+        "build": "node scripts/turbo.mjs build",
+        "build:native": "cargo +stable build --locked --manifest-path native/Cargo.toml",
+        "package": "node scripts/package.mjs",
+        "clean": "node scripts/clean.mjs"
+    },
+    "devDependencies": {
+        "@playwright/test": "catalog:",
+        "@types/node": "catalog:",
+        "@vitejs/plugin-vue": "catalog:",
+        "@vue/test-utils": "catalog:",
+        "dependency-cruiser": "catalog:",
+        "eslint": "catalog:",
+        "eslint-plugin-vue": "catalog:",
+        "lefthook": "catalog:",
+        "prettier": "catalog:",
+        "turbo": "catalog:",
+        "typescript": "catalog:",
+        "typescript-eslint": "catalog:",
+        "vite": "catalog:",
+        "vitest": "catalog:",
+        "vue": "catalog:",
+        "vue-eslint-parser": "catalog:",
+        "@neowo/network": "workspace:*"
+    }
+}

@@ -1,0 +1,15 @@
+node_modules/
+.turbo/
+dist/
+out/
+release/
+coverage/
+*.tsbuildinfo
+.vitepress/cache/
+playwright-report/
+test-results/
+/native/target/
+.env
+.env.*
+!.env.example
+.DS_Store

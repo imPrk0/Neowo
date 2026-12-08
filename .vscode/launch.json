@@ -1,0 +1,20 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Desktop main",
+            "type": "node-terminal",
+            "request": "launch",
+            "command": "pnpm --filter @neowo/desktop dev:debug",
+            "cwd": "${workspaceFolder}"
+        },
+        {
+            "name": "Desktop renderer and preload",
+            "type": "chrome",
+            "request": "attach",
+            "address": "127.0.0.1",
+            "port": 9222,
+            "webRoot": "${workspaceFolder}/apps/desktop/src/renderer"
+        }
+    ]
+}

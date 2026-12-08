@@ -1,0 +1,72 @@
+.dark .neowo-docs {
+    --vp-nav-bg-color: var(--vp-c-bg);
+    --vp-local-nav-bg-color: var(--vp-nav-bg-color);
+    --vp-nav-screen-bg-color: var(--vp-nav-bg-color);
+}
+
+.neowo-docs .appearance-toggle {
+    margin-inline-start: 0.5rem;
+}
+
+.neowo-docs :is(.VPSidebarItem .item .link, .VPDoc .content a):focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+    border-radius: 4px;
+}
+
+.neowo-docs .VPNavBarTitle .title {
+    font-weight: 700;
+    letter-spacing: -0.015em;
+}
+
+.neowo-docs .VPSidebarItem.level-1 .item .link {
+    border-radius: var(--radius);
+    padding-inline: 0.65rem;
+    transition: background-color 0.15s ease;
+}
+
+.neowo-docs .VPSidebarItem.level-1 .item .link:hover {
+    background: var(--muted);
+}
+
+.neowo-docs .VPSidebarItem.level-1.is-active > .item .link {
+    background: var(--accent);
+}
+
+.neowo-docs .VPDoc .vp-doc :is(h1, h2, h3),
+.site-prose.vp-doc :is(h1, h2, h3) {
+    font-weight: var(--heading-weight);
+    line-height: var(--heading-leading);
+    letter-spacing: var(--heading-tracking);
+}
+
+.neowo-docs .VPDoc .vp-doc :is(p, li),
+.site-prose.vp-doc :is(p, li) {
+    line-height: var(--prose-leading);
+}
+
+.neowo-docs .VPDocFooter .pager-link {
+    background: var(--card);
+    border-radius: var(--radius);
+}
+
+.neowo-docs :is(.VPNavBarTranslations, .VPNavScreenTranslations, .VPNavBarExtra, .VPNavBarSocialLinks),
+.neowo-docs .docs-nav-socials {
+    display: none;
+}
+
+@media (min-width: 768px) {
+    .neowo-docs .docs-nav-socials {
+        display: flex;
+        align-items: center;
+        margin-inline-start: 0.5rem;
+    }
+
+    .docs-nav-socials::before {
+        width: 1px;
+        height: 24px;
+        margin-inline-end: 0.5rem;
+        background: var(--vp-c-divider);
+        content: '';
+    }
+}

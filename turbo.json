@@ -1,0 +1,15 @@
+{
+    "$schema": "https://turborepo.dev/schema.json",
+    "globalDependencies": [".node-version", "scripts/environment.mjs", "tsconfig.base.json"],
+    "remoteCache": { "enabled": false },
+    "tasks": {
+        "build": {
+            "dependsOn": ["^build"],
+            "inputs": ["$TURBO_DEFAULT$", "$TURBO_ROOT$/Neowo.svg"],
+            "env": ["NEOWO_DOCS_BASE", "NEOWO_DOCS_REPOSITORY", "GITHUB_REPOSITORY"],
+            "outputs": ["dist/**", "out/**", ".vitepress/dist/**"]
+        },
+        "typecheck": { "dependsOn": ["^build"], "outputs": [] },
+        "dev": { "cache": false, "persistent": true, "passThroughEnv": ["NEOWO_*", "ELECTRON_NO_TELEMETRY"] }
+    }
+}

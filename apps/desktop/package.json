@@ -1,0 +1,39 @@
+{
+    "name": "@neowo/desktop",
+    "version": "0.1.0",
+    "private": true,
+    "license": "MIT",
+    "type": "module",
+    "productName": "Neowo",
+    "main": "./out/main/index.js",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "typecheck": "vue-tsc --noEmit",
+        "package": "electron-builder --publish never",
+        "dev:debug": "vite --mode debug"
+    },
+    "devDependencies": {
+        "@iconify-json/lucide": "catalog:",
+        "@neowo/contracts": "workspace:*",
+        "@neowo/core": "workspace:*",
+        "@neowo/i18n": "workspace:*",
+        "@neowo/network": "workspace:*",
+        "@neowo/ui": "workspace:*",
+        "@types/node": "catalog:",
+        "@vitejs/plugin-vue": "catalog:",
+        "electron": "catalog:",
+        "electron-builder": "catalog:",
+        "pinia": "catalog:",
+        "reka-ui": "catalog:",
+        "sass": "catalog:",
+        "unocss": "catalog:",
+        "vite": "catalog:",
+        "vite-plugin-electron": "catalog:",
+        "vue": "catalog:",
+        "vue-router": "catalog:",
+        "vue-tsc": "catalog:"
+    },
+    "description": "A local-first API engineering workspace",
+    "author": "Neowo contributors"
+}

@@ -1,0 +1,53 @@
+packages:
+  - apps/*
+  - packages/*
+
+catalog:
+  '@playwright/test': 1.65.2
+  '@types/node': 24.10.1
+  '@vitejs/plugin-vue': 6.1.1
+  '@vue/test-utils': 2.6.0
+  dependency-cruiser: 18.9.0
+  electron: 45.6.1
+  electron-builder: 26.18.0
+  eslint: 10.16.0
+  eslint-plugin-vue: 10.13.0
+  lefthook: 2.3.1
+  prettier: 3.10.2
+  turbo: 2.11.14
+  typescript: 6.0.3
+  typescript-eslint: 8.74.0
+  undici: 8.14.1
+  vite: 8.4.1
+  vitepress: 1.6.4
+  vitest: 5.1.2
+  vue: 3.5.47
+  vue-eslint-parser: 10.5.1
+  vue-tsc: 3.4.1
+  zod: 4.6.7
+  '@iconify-json/lucide': 1.2.165
+  pinia: 4.1.0
+  reka-ui: 2.12.0
+  sass: 1.108.2
+  unocss: 66.14.0
+  vite-plugin-electron: 1.2.0
+  vue-router: 4.6.5
+
+allowBuilds:
+  # Sass uses the platform watcher package without building it from source.
+  '@parcel/watcher': false
+  # VitePress uses esbuild. Its postinstall verifies the platform executable.
+  esbuild: true
+  # Install repository hooks explicitly with pnpm run setup.
+  lefthook: false
+  # Squirrel.Windows is outside the desktop packaging targets.
+  electron-winstaller: false
+
+minimumReleaseAgeStrict: true
+
+overrides:
+  # VitePress 1.x still requests Vite 5. Use the patched Vite 6 release.
+  'vitepress>vite': 6.4.4
+  # electron-builder and node-gyp currently request tar 7.
+  'app-builder-lib>tar': 8.0.2
+  'node-gyp>tar': 8.0.2
