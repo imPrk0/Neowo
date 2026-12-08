@@ -24,6 +24,15 @@ export default {
         closeLanguages: 'Close language picker',
         skip: 'Skip to content'
     },
+    cookies: {
+        settings: 'Cookie settings',
+        title: 'Analytics cookies',
+        description:
+            'With your permission, we use Google Analytics to understand how people use this website and its documentation.',
+        reject: 'Reject analytics',
+        accept: 'Allow analytics',
+        close: 'Close'
+    },
     appearance: {
         label: 'Appearance',
         auto: 'Follow system',
@@ -65,6 +74,7 @@ export default {
     sourcePolicy: 'Read the repository Code of Conduct',
     product: 'Product',
     footer: {
+        license: 'MIT License',
         features: 'Features',
         resources: 'Resources',
         community: 'Community',

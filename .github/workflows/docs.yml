@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'apps/docs/**'
+      - '.github/workflows/docs.yml'
 
 permissions:
   contents: read
@@ -30,6 +31,7 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - run: pnpm --filter @neowo/docs build
         env:
+          VITE_NEOWO_DOCS_ANALYTICS: '1'
           NEOWO_DOCS_BASE: ${{ steps.pages.outputs.base_path }}/
       - uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
         with:
