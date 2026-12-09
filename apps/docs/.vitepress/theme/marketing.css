@@ -429,6 +429,49 @@
     gap: 0.9rem;
 }
 
+.site-workflow-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.site-feature-group + .site-feature-group {
+    margin-block-start: 2rem;
+}
+
+.site-feature-group > h3 {
+    margin-block-end: 0.75rem;
+    color: var(--muted-foreground);
+    font-size: 1rem;
+    font-weight: var(--heading-weight);
+}
+
+.site-storage {
+    border-block: 1px solid var(--border);
+    background: var(--muted);
+}
+
+.site-open-source {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.25rem 2rem;
+}
+
+.site-open-source h2 {
+    margin-block-end: 0.65rem;
+}
+
+.site-open-source p {
+    color: var(--muted-foreground);
+    line-height: var(--prose-leading);
+}
+
+.site-source-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+}
+
 .site-card {
     border: 1px solid var(--border);
     border-radius: calc(var(--radius) + 0.2rem);
@@ -440,26 +483,11 @@
     padding: clamp(1rem, 2.65vw, 1.65rem);
 }
 
-.site-feature-icon {
-    display: grid;
-    place-items: center;
-    width: 2.25rem;
-    min-height: 2.25rem;
-    border-radius: var(--radius);
-    background: var(--accent);
-    color: var(--primary);
-    font-size: 1.08rem;
-    font-weight: 700;
-}
-
 .site-feature h3,
+.site-feature h4,
 .download-source h2 {
     font-size: 1.12rem;
     font-weight: var(--heading-weight);
-}
-
-.site-feature h3 {
-    margin-top: 1rem;
 }
 
 .site-feature p,

@@ -44,7 +44,7 @@ export default {
     home: {
         title: '本地优先的',
         accent: 'API 工作区。',
-        intro: '发送 HTTP 请求、检查响应，把 API 开发工作留在自己的电脑上。',
+        intro: '在同一个工作区设计、调试和测试 API，用集合管理请求，并从接口定义生成可分享的文档。',
         readDocs: '阅读文档',
         preview: '本地请求预览',
         workspace: '工作区',
@@ -55,12 +55,36 @@ export default {
         response: '响应',
         send: '发送',
         headers: '请求头',
-        heading: '掌握自己的 API 开发流程。',
+        heading: '在同一个工作区开发 API',
+        available: '桌面工作区已提供',
         features: [
-            { title: '本地优先', body: '核心工作流程支持离线使用，无需账号。' },
-            { title: '重视隐私', body: '没有遥测。项目数据仅在你授权后离开设备。' },
-            { title: '开放源代码', body: '桌面版核心免费，采用 MIT 许可证。' }
-        ]
+            { title: '接口设计', body: '定义接口的方法、路径、参数和响应示例，并统一纳入 API 集合。' },
+            { title: 'HTTP 请求调试', body: '切换环境、配置认证，在请求旁查看响应头和响应正文。' },
+            { title: '响应断言与基础压测', body: '检查状态码和响应内容，按指定并发数运行基础负载测试。' },
+            { title: '自动生成接口文档', body: '从接口定义、描述和响应示例生成独立的 HTML 文档，便于分享。' }
+        ],
+        roadmap: '功能路线图',
+        planned: [
+            { title: '自动化测试', body: '将接口检查组合成可重复运行的测试套件，在不同环境中验证 API 行为。' },
+            { title: 'Mock 服务', body: '根据接口定义返回示例响应，让前后端在接口实现完成前并行开发。' },
+            { title: '抓包并自动生成接口', body: '检查捕获的 HTTP 流量，将选中的请求自动转换为集合中可编辑的接口。' },
+            {
+                title: '通过 MCP 连接 AI 工具',
+                body: '通过模型上下文协议（MCP）向 AI 客户端提供 API 工具，调用受你授予的权限约束。'
+            }
+        ],
+        storageHeading: '选择项目数据的存放方式',
+        storage: [
+            {
+                title: '本机存储',
+                body: '核心桌面流程可在本机使用，无需账号，桌面应用不收集遥测。项目文件规划支持放在本地目录，也可以交由 iCloud Drive 或 OneDrive 同步。'
+            },
+            { title: '云端服务器 · 规划中', body: '按需启用云端项目同步和团队协作。项目数据仅在你授权后上传。' },
+            { title: '自部署服务器 · 规划中', body: '在自己的基础设施上部署协作服务，自主管理访问权限和备份。' }
+        ],
+        openHeading: '完全开源，采用 MIT 许可证',
+        openBody: 'Neowo 的源代码公开，允许按照 MIT 许可证查看、修改和再分发。',
+        source: '查看源代码'
     },
     download: {
         title: '下载 Neowo',

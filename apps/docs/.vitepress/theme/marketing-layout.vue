@@ -104,7 +104,13 @@ const footerGroups = computed(() => {
             </div>
         </header>
         <main id="main-content" class="site-main" tabindex="-1">
-            <HomePage v-if="isHome" :copy="copy" :docs-url="siteUrl('docs/')" :download-url="siteUrl('download')" />
+            <HomePage
+                v-if="isHome"
+                :copy="copy"
+                :docs-url="siteUrl('docs/')"
+                :download-url="siteUrl('download')"
+                :repository-url="theme.repositoryUrl"
+            />
             <DownloadPage
                 v-else-if="isDownload"
                 :copy="copy.download"

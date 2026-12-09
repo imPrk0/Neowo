@@ -7,11 +7,13 @@ import vite from './vite.config';
 const base: string = process.env.NEOWO_DOCS_BASE?.replace(/\/?$/, '/') ?? '/';
 const repository = process.env.NEOWO_DOCS_REPOSITORY ?? process.env.GITHUB_REPOSITORY;
 const repositoryUrl =
-    repository && /^[a-z\d][a-z\d-]*\/[a-z\d_.-]+$/i.test(repository) ? `https://github.com/${repository}` : null;
+    repository && /^[a-z\d][a-z\d-]*\/[a-z\d_.-]+$/i.test(repository)
+        ? `https://github.com/${repository}`
+        : 'https://github.com/imPrk0/Neowo';
 
 // Shared by the website footer and documentation navigation. Leave a link empty to hide it.
 const socialLinks = [
-    { icon: 'github', ariaLabel: 'GitHub', link: repositoryUrl ?? 'https://github.com/imPrk0/Neowo' },
+    { icon: 'github', ariaLabel: 'GitHub', link: repositoryUrl },
     { icon: 'discord', ariaLabel: 'Discord', link: 'https://discord.gg/7CYgHHEfmv' }
 ] satisfies DefaultTheme.SocialLink[];
 const activeSocialLinks = socialLinks.filter(({ link }) => link.trim());
@@ -35,7 +37,7 @@ export default defineConfigWithTheme<DefaultTheme.Config & { repositoryUrl?: str
             src: '/neowo-icon.png',
             alt: ''
         },
-        ...(repositoryUrl ? { repositoryUrl } : {}),
+        repositoryUrl,
         ...(activeSocialLinks.length ? { socialLinks: activeSocialLinks } : {})
     },
 
