@@ -58,9 +58,7 @@ async function closePanel() {
                         <span class="language-flag" :class="locale.flag" aria-hidden="true" />
                         <span class="language-option-label">
                             <strong>{{ locale.label }}</strong>
-                            <small :lang="locale.lang === 'en-HK' ? 'zh-Hant-HK' : undefined">{{
-                                locale.region
-                            }}</small>
+                            <small>{{ locale.region }}</small>
                         </span>
                     </a>
                 </li>

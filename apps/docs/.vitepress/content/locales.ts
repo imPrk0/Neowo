@@ -48,10 +48,10 @@ const chineseSingapore = regionalLocale('zh-SG', '简体中文', '新加坡', 's
 const chineseTaiwan = regionalLocale('zh-TW', '繁體中文', '台灣', 'tw', zhTW);
 
 export const locales = [
-    regionalLocale('en-GB', 'English', 'United Kingdom', 'gb', enInternational),
-    regionalLocale('en-HK', 'English', hongKong, 'hk', enInternational),
-    regionalLocale('en-SG', 'English', 'Singapore', 'sg', enInternational),
     rootLocale,
+    regionalLocale('en-GB', 'English', 'United Kingdom', 'gb', enInternational),
+    regionalLocale('en-HK', 'English', 'Hong Kong S.A.R.', 'hk', enInternational),
+    regionalLocale('en-SG', 'English', 'Singapore', 'sg', enInternational),
     regionalLocale('ja-JP', '日本語', '日本国', 'jp', jaJP),
     regionalLocale('ko-KR', '한국어', '대한민국', 'kr', koKR),
     regionalLocale('ms-MY', 'Bahasa Melayu', 'Malaysia', 'my', msMY),

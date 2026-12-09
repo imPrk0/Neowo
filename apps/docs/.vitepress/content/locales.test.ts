@@ -2,12 +2,12 @@ import { describe, expect, it } from 'vitest';
 import { locales, resolveSiteLocale } from './locales';
 
 describe('website language selection', () => {
-    it('sorts all language codes alphabetically', () => {
+    it('lists the root locale first and sorts the remaining language codes', () => {
         expect(locales.map(({ lang }) => lang)).toEqual([
+            'en-US',
             'en-GB',
             'en-HK',
             'en-SG',
-            'en-US',
             'ja-JP',
             'ko-KR',
             'ms-MY',
@@ -20,9 +20,9 @@ describe('website language selection', () => {
         ]);
     });
 
-    it('uses the requested region name for every Hong Kong entry', () => {
+    it('displays the Hong Kong region name in the language of each entry', () => {
         expect(locales.filter(({ lang }) => lang.endsWith('-HK')).map(({ region }) => region)).toEqual([
-            '香港特別行政區',
+            'Hong Kong S.A.R.',
             '香港特別行政區',
             '香港特別行政區'
         ]);
