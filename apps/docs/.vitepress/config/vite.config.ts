@@ -12,6 +12,7 @@ import circleFlags from './icons/circle-flags.json';
 import devicon from './icons/devicon.json';
 import flatColorIcons from './icons/flat-color-icons.json';
 import fontisto from './icons/fontisto.json';
+import logos from './icons/logos.json';
 import selfhst from './icons/selfhst.json';
 import thesvgColor from './icons/thesvg-color.json';
 
@@ -26,6 +27,7 @@ export default {
                         devicon: () => devicon,
                         'flat-color-icons': () => flatColorIcons,
                         fontisto: () => fontisto,
+                        logos: () => logos,
                         selfhst: () => selfhst,
                         'thesvg-color': () => thesvgColor
                     }

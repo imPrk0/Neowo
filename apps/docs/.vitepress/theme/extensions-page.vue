@@ -9,7 +9,7 @@ const groups = [
         platforms: [
             { name: 'Safari', icon: 'i-devicon-safari' },
             { name: 'Chromium', icon: 'i-thesvg-color-chromium' },
-            { name: 'Firefox', icon: 'i-devicon-firefox' }
+            { name: 'Firefox', icon: 'i-logos-firefox' }
         ]
     },
     {

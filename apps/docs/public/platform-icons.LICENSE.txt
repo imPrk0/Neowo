@@ -1,12 +1,16 @@
 Platform icons bundled from Iconify
 
-JetBrains icon by selfh.st/icons, licensed under CC BY 4.0.
+JetBrains and Windows icons from selfh.st/icons, licensed under CC BY 4.0.
 Source: https://github.com/selfhst/icons
 License: https://creativecommons.org/licenses/by/4.0/
-The SVG is bundled as a CSS background. Its artwork and colors are unchanged.
+The SVGs are bundled as CSS backgrounds. Their artwork and colors are unchanged.
 JetBrains and the JetBrains logo are trademarks of JetBrains s.r.o.
 
-Safari, Firefox, and Visual Studio Code artwork from Devicon
+Firefox artwork from SVG Logos by Gil Barbara, distributed under CC0 1.0.
+Source: https://github.com/gilbarbara/logos
+License: https://raw.githubusercontent.com/gilbarbara/logos/master/LICENSE.txt
+
+Safari and Visual Studio Code artwork from Devicon
 https://github.com/devicons/devicon
 Copyright (c) 2015 konpa
 
