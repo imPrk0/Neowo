@@ -57,20 +57,63 @@ export default {
         send: 'Hantar',
         headers: 'Pengepala',
         heading: 'Bangunkan API mengikut cara anda.',
+        available: 'Tersedia dalam ruang kerja desktop',
         features: [
             {
-                title: 'Utamakan penggunaan setempat',
-                body: 'Aliran kerja teras boleh dijalankan di luar talian tanpa akaun.'
+                title: 'Reka bentuk titik akhir',
+                body: 'Takrifkan kaedah, laluan, parameter dan contoh respons semasa membina koleksi API.'
             },
             {
-                title: 'Direka untuk privasi',
-                body: 'Tiada telemetri. Data projek hanya dihantar keluar daripada peranti dengan kebenaran anda.'
+                title: 'Nyahpepijat permintaan HTTP',
+                body: 'Tukar persekitaran, konfigurasikan pengesahan dan periksa pengepala serta isi respons di sisi permintaan.'
             },
             {
-                title: 'Sumber terbuka',
-                body: 'Teras aplikasi desktop adalah percuma dan tersedia di bawah lesen GPL v3.'
+                title: 'Semak respons dan jalankan ujian beban',
+                body: 'Semak kod status dan kandungan respons, kemudian jalankan ujian beban asas dengan bilangan permintaan serentak yang boleh dilaraskan.'
+            },
+            {
+                title: 'Jana dokumentasi API',
+                body: 'Eksport keterangan titik akhir dan contoh respons sebagai dokumentasi HTML kendiri.'
             }
-        ]
+        ],
+        roadmap: 'Dalam pelan pembangunan',
+        planned: [
+            {
+                title: 'Suit ujian automatik',
+                body: 'Gabungkan semakan permintaan dalam suit ujian yang boleh diulang untuk mengesahkan tingkah laku API merentas persekitaran.'
+            },
+            {
+                title: 'API olok-olok',
+                body: 'Sajikan contoh respons daripada takrifan titik akhir supaya pembangunan bahagian hadapan dan bahagian belakang boleh berjalan serentak.'
+            },
+            {
+                title: 'Tangkap trafik dan jana titik akhir',
+                body: 'Periksa trafik HTTP yang ditangkap dan tukarkan permintaan terpilih kepada titik akhir yang boleh disunting dalam koleksi.'
+            },
+            {
+                title: 'Sambungkan alat AI melalui MCP',
+                body: 'Benarkan klien AI yang diberi kuasa mencari dan memanggil alat API melalui Model Context Protocol (MCP) dalam skop kebenaran yang anda tetapkan.'
+            }
+        ],
+        storageHeading: 'Pilih tempat menyimpan projek',
+        storage: [
+            {
+                title: 'Storan setempat',
+                body: 'Jalankan aliran kerja teras desktop pada peranti anda tanpa akaun atau telemetri desktop. Format projek yang dirancang menggunakan fail setempat yang boleh disimpan dalam folder yang disegerakkan oleh iCloud Drive atau OneDrive.'
+            },
+            {
+                title: 'Awan terhos · Dirancang',
+                body: 'Dayakan penyegerakan projek berasaskan pelayan dan kerjasama pasukan jika diperlukan. Data projek hanya dimuat naik dengan kebenaran anda.'
+            },
+            {
+                title: 'Pelayan hos kendiri · Dirancang',
+                body: 'Jalankan pelayan kerjasama pada infrastruktur sendiri dan urus akses serta sandaran anda.'
+            }
+        ],
+        openHeading: 'Sumber terbuka di bawah GNU GPL v3',
+        openBody:
+            'Kod sumber Neowo tersedia kepada umum. Anda boleh membaca, mengubah suai dan mengedarkannya semula di bawah GNU GPL v3.',
+        source: 'Lihat kod sumber'
     },
     download: {
         title: 'Muat turun Neowo',
