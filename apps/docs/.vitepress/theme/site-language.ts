@@ -1,5 +1,5 @@
 import { withBase } from 'vitepress';
-import { locales, resolveSiteLocale } from '../content/locales';
+import { locales, resolveSiteLocale, rootLocale } from '../content/locales';
 import type { SiteLocale } from '../content/locales';
 
 const preferenceKey = 'neowo-site-language';
@@ -29,6 +29,6 @@ export function redirectToPreferredLanguage(relativePath: string) {
     }
     const preferred = locales.find(({ lang }) => lang === saved) ?? resolveSiteLocale(navigator.languages);
     if (preferred.key === 'root') return;
-    const target = localeTarget(preferred, locales[0], relativePath);
+    const target = localeTarget(preferred, rootLocale, relativePath);
     if (target) location.replace(target + location.search + location.hash);
 }

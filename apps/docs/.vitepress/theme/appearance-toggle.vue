@@ -2,11 +2,11 @@
 import { useData } from 'vitepress';
 import { computed } from 'vue';
 import type { Appearance } from '../appearance';
-import { locales } from '../content/locales';
+import { locales, rootLocale } from '../content/locales';
 
 const appearance = defineModel<Appearance>({ required: true });
 const { localeIndex } = useData();
-const labels = computed(() => (locales.find(({ key }) => key === localeIndex.value) ?? locales[0]).copy.appearance);
+const labels = computed(() => (locales.find(({ key }) => key === localeIndex.value) ?? rootLocale).copy.appearance);
 const label = computed(() => `${labels.value.label}: ${labels.value[appearance.value]}`);
 
 const nextAppearance = { auto: 'light', light: 'dark', dark: 'auto' } as const satisfies Record<Appearance, Appearance>;

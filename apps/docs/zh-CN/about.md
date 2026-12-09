@@ -10,4 +10,4 @@ Neowo 是支持 macOS、Windows 和 Linux 的开源 API 工程工作区，采用
 
 桌面应用的核心工作流程支持离线使用，项目文件便于使用 Git 管理，数据由用户掌控。AI 集成是可选功能。桌面版核心免费，采用 MIT 许可证。
 
-试用[本地请求示例](/zh-CN/docs/local-request)，或阅读 [Neowo 的隐私承诺](/zh-CN/privacy)。
+试用[本地请求示例](./docs/local-request)，或阅读 [Neowo 的隐私承诺](./privacy)。

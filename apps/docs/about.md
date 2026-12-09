@@ -10,4 +10,4 @@ Neowo is an open-source, local-first API engineering workspace for macOS, Window
 
 We build the desktop app around offline core workflows, Git-friendly project files, and user control over data. AI integrations are optional. The desktop core is free and distributed under the MIT license.
 
-Try the [local request example](/docs/local-request) or learn about [Neowo’s privacy commitments](/privacy).
+Try the [local request example](./docs/local-request) or learn about [Neowo’s privacy commitments](./privacy).

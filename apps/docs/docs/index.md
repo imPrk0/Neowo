@@ -4,8 +4,8 @@ Neowo is a local-first workspace for API engineering. The desktop example lets y
 
 ## Get started
 
-Follow the [local request example](/docs/local-request) to install the development dependencies, run Neowo, and inspect a successful response, an HTTP error, and a connection error.
+Follow the [local request example](./local-request) to install the development dependencies, run Neowo, and inspect a successful response, an HTTP error, and a connection error.
 
 ## Desktop builds
 
-Visit the [download page](/download) for packaging formats and release information.
+Visit the [download page](../download) for packaging formats and release information.

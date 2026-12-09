@@ -4,7 +4,7 @@ import type { DefaultTheme } from 'vitepress';
 import { VPSocialLinks } from 'vitepress/theme-without-fonts';
 import { computed } from 'vue';
 import type { Appearance } from '../appearance';
-import { locales } from '../content/locales';
+import { locales, rootLocale } from '../content/locales';
 import AppearanceToggle from './appearance-toggle.vue';
 import DownloadPage from './download-page.vue';
 import ExtensionsPage from './extensions-page.vue';
@@ -13,7 +13,7 @@ import LanguagePicker from './language-picker.vue';
 
 const appearance = defineModel<Appearance>('appearance', { required: true });
 const { frontmatter, localeIndex, page, theme } = useData<DefaultTheme.Config & { repositoryUrl?: string }>();
-const locale = computed(() => locales.find(({ key }) => key === localeIndex.value) ?? locales[0]);
+const locale = computed(() => locales.find(({ key }) => key === localeIndex.value) ?? rootLocale);
 const copy = computed(() => locale.value.copy);
 const relativePath = computed(() =>
     page.value.relativePath

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { useData, useRoute, withBase } from 'vitepress';
 import { computed, nextTick, onMounted, onUnmounted, ref, watch } from 'vue';
-import { locales } from '../content/locales';
+import { locales, rootLocale } from '../content/locales';
 import {
     analyticsPreferenceKey,
     parseAnalyticsPreference,
@@ -13,7 +13,7 @@ import {
 
 const { localeIndex } = useData();
 const route = useRoute();
-const locale = computed(() => locales.find(({ key }) => key === localeIndex.value) ?? locales[0]);
+const locale = computed(() => locales.find(({ key }) => key === localeIndex.value) ?? rootLocale);
 const copy = computed(() => locale.value.copy.cookies);
 const privacyUrl = computed(() => withBase(`${locale.value.prefix}/privacy#cookie-settings`));
 const ready = ref(false);
