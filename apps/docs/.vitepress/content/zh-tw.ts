@@ -82,8 +82,8 @@ export default {
             { title: '雲端伺服器 · 規劃中', body: '按需啟用雲端專案同步和團隊協作。專案資料只會在你授權後上傳。' },
             { title: '自行部署伺服器 · 規劃中', body: '在自己的基礎設施上部署協作服務，自行管理存取權限和備份。' }
         ],
-        openHeading: '完整開放原始碼，採用 MIT 授權',
-        openBody: 'Neowo 的原始碼公開，可依 MIT 授權條款檢視、修改及再散布。',
+        openHeading: '完整開放原始碼，採用 GPL v3 授權',
+        openBody: 'Neowo 的原始碼公開，可依 GPL v3 授權條款檢視、修改及再散布。',
         source: '查看原始碼'
     },
     download: {
@@ -103,7 +103,7 @@ export default {
     product: '產品',
     footer: {
         iconCredits: '圖示授權',
-        license: 'MIT 授權',
+        license: 'GPL v3 授權',
         features: '功能',
         resources: '資源',
         community: '社群',

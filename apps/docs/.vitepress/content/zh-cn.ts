@@ -82,8 +82,8 @@ export default {
             { title: '云端服务器 · 规划中', body: '按需启用云端项目同步和团队协作。项目数据仅在你授权后上传。' },
             { title: '自部署服务器 · 规划中', body: '在自己的基础设施上部署协作服务，自主管理访问权限和备份。' }
         ],
-        openHeading: '完全开源，采用 MIT 许可证',
-        openBody: 'Neowo 的源代码公开，允许按照 MIT 许可证查看、修改和再分发。',
+        openHeading: '完全开源，采用 GPL v3 许可证',
+        openBody: 'Neowo 的源代码公开，允许按照 GPL v3 许可证查看、修改和再分发。',
         source: '查看源代码'
     },
     download: {
@@ -103,7 +103,7 @@ export default {
     product: '产品',
     footer: {
         iconCredits: '图标许可',
-        license: 'MIT 许可证',
+        license: 'GPL v3 许可证',
         features: '功能',
         resources: '资源',
         community: '社区',

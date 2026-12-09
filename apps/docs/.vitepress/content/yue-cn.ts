@@ -59,7 +59,7 @@ export default {
         features: [
             { title: '本机优先', body: '核心工作流程离线都用到，唔使开账号。' },
             { title: '重视隐私', body: '冇遥测。专案资料只会喺你授权之后先传出设备。' },
-            { title: '开放源码', body: '桌面版核心免费，采用 MIT 授权。' }
+            { title: '开放源码', body: '桌面版核心免费，采用 GPL v3 授权。' }
         ]
     },
     download: {
@@ -79,7 +79,7 @@ export default {
     product: '产品',
     footer: {
         iconCredits: '图示来源',
-        license: 'MIT 授权',
+        license: 'GPL v3 授权',
         features: '功能',
         resources: '资源',
         community: '社群',

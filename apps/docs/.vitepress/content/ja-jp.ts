@@ -110,8 +110,8 @@ export default {
                 body: '共同作業用のサーバーを自分のインフラに設置し、アクセス権限やバックアップを管理できます。'
             }
         ],
-        openHeading: 'MIT ライセンスのオープンソース',
-        openBody: 'Neowo のソースコードは公開されており、MIT ライセンスに従って閲覧、変更、再配布できます。',
+        openHeading: 'GPL v3 ライセンスのオープンソース',
+        openBody: 'Neowo のソースコードは公開されており、GPL v3 ライセンスに従って閲覧、変更、再配布できます。',
         source: 'ソースコードを見る'
     },
     download: {
@@ -131,7 +131,7 @@ export default {
     product: '製品',
     footer: {
         iconCredits: 'アイコンの出典',
-        license: 'MIT ライセンス',
+        license: 'GPL v3 ライセンス',
         features: '機能',
         resources: 'リソース',
         community: 'コミュニティ',

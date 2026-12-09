@@ -6,7 +6,7 @@ Neowo is a local-first, privacy-first, security-first, AI-native API engineering
 
 Give Neowo its own visual identity. Organize the workbench around collections and request tabs, and keep execution separate from the interface. Resolve tradeoffs in this order: safety and stability, correctness, performance, user experience, then feature breadth.
 
-The open-source desktop core remains free. Optional paid cloud services may be introduced later. MIT is the planned project license. The product has no assigned slogan.
+The open-source desktop core remains free. Optional paid cloud services may be introduced later. The project is licensed under GNU GPL v3. The product has no assigned slogan.
 
 ## Permanent commitments
 

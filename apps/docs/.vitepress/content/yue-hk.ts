@@ -59,7 +59,7 @@ export default {
         features: [
             { title: '本機優先', body: '核心工作流程離線都用到，唔使開帳戶。' },
             { title: '重視私隱', body: '冇遙測。專案資料只會喺你授權之後先傳出裝置。' },
-            { title: '開放源碼', body: '桌面版核心免費，採用 MIT 授權。' }
+            { title: '開放源碼', body: '桌面版核心免費，採用 GPL v3 授權。' }
         ]
     },
     download: {
@@ -79,7 +79,7 @@ export default {
     product: '產品',
     footer: {
         iconCredits: '圖示來源',
-        license: 'MIT 授權',
+        license: 'GPL v3 授權',
         features: '功能',
         resources: '資源',
         community: '社群',

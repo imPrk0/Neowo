@@ -66,7 +66,10 @@ export default {
                 title: 'Direka untuk privasi',
                 body: 'Tiada telemetri. Data projek hanya dihantar keluar daripada peranti dengan kebenaran anda.'
             },
-            { title: 'Sumber terbuka', body: 'Teras aplikasi desktop adalah percuma dan tersedia di bawah lesen MIT.' }
+            {
+                title: 'Sumber terbuka',
+                body: 'Teras aplikasi desktop adalah percuma dan tersedia di bawah lesen GPL v3.'
+            }
         ]
     },
     download: {
@@ -87,7 +90,7 @@ export default {
     product: 'Produk',
     footer: {
         iconCredits: 'Kredit ikon',
-        license: 'Lesen MIT',
+        license: 'Lesen GPL v3',
         features: 'Ciri',
         resources: 'Sumber',
         community: 'Komuniti',

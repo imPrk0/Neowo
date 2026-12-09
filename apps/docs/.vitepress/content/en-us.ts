@@ -108,8 +108,8 @@ export default {
                 body: 'Run the collaboration server on your own infrastructure and manage access and backups yourself.'
             }
         ],
-        openHeading: 'Open source under the MIT License',
-        openBody: 'Neowo’s source code is public. Read, modify, and redistribute it under the MIT License.',
+        openHeading: 'Open source under GNU GPL v3',
+        openBody: 'Neowo’s source code is public. Read, modify, and redistribute it under GNU GPL v3.',
         source: 'View source code'
     },
     download: {
@@ -129,7 +129,7 @@ export default {
     product: 'Product',
     footer: {
         iconCredits: 'Icon credits',
-        license: 'MIT License',
+        license: 'GNU GPL v3',
         features: 'Features',
         resources: 'Resources',
         community: 'Community',

@@ -4,7 +4,7 @@ This plan applies when the maintainer asks to initialize the monorepo. Use [PROJ
 
 ## 1. Establish the workspace
 
-- Inspect the current worktree and manifest. Reconcile the initial manifest version and license with the agreed `0.1.0` and MIT settings during bootstrap. Remove the placeholder test script when a real test runner is wired in.
+- Inspect the current worktree and manifest. Reconcile the initial manifest version and license with the agreed version `0.1.0` and the project license in [LICENSE](LICENSE) during bootstrap. Remove the placeholder test script when a real test runner is wired in.
 - Pin compatible toolchain versions, bring up pnpm Workspaces and Catalogs, and configure Turborepo with local-only caching. Establish the TypeScript, lint, format, and dependency-boundary configuration and the shared Git and editor settings.
 - Obtain approval for the dependencies needed by the relevant phase. Add setup and diagnostics scripts and document one reproducible development path from a clean checkout.
 

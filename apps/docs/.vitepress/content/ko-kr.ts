@@ -62,7 +62,7 @@ export default {
                 title: '개인정보 보호',
                 body: '원격 측정 데이터를 수집하지 않습니다. 프로젝트 데이터는 사용자가 허용할 때만 기기 외부로 전송됩니다.'
             },
-            { title: '오픈 소스', body: '데스크톱 앱의 핵심 기능은 무료이며 MIT 라이선스로 제공됩니다.' }
+            { title: '오픈 소스', body: '데스크톱 앱의 핵심 기능은 무료이며 GPL v3 라이선스로 제공됩니다.' }
         ]
     },
     download: {
@@ -82,7 +82,7 @@ export default {
     product: '제품',
     footer: {
         iconCredits: '아이콘 출처',
-        license: 'MIT 라이선스',
+        license: 'GPL v3 라이선스',
         features: '기능',
         resources: '자료',
         community: '커뮤니티',

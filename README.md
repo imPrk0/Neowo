@@ -41,4 +41,4 @@ Collections, environments, request edits, response designs, and cases live in th
 | `native`                      | Optional native workspace                                    |
 | `scripts`, `tooling`, `tests` | Development commands, shared checks, and fixtures            |
 
-See [Contributing](CONTRIBUTING.md), [Architecture](ARCHITECTURE.md), [Engineering standards](ENGINEERING.md), and the [MIT license](LICENSE).
+See [Contributing](CONTRIBUTING.md), [Architecture](ARCHITECTURE.md), [Engineering standards](ENGINEERING.md), and the [GNU General Public License v3](LICENSE).

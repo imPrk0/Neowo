@@ -139,8 +139,8 @@ const footerGroups = computed(() => {
                         </p>
 
                         <p>
-                            <a href="https://github.com/imPrk0/Neowo/blob/master/LICENSE" target="_blank">
-                                MIT&nbsp;Licensed.
+                            <a href="https://github.com/imPrk0/Neowo/blob/main/LICENSE" target="_blank">
+                                {{ copy.footer.license }}
                             </a>
                         </p>
                     </div>
