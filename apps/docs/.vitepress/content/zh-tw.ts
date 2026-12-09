@@ -44,7 +44,7 @@ export default {
     home: {
         title: '本機優先的',
         accent: 'API 工作區。',
-        intro: '傳送 HTTP 請求、檢查回應，把 API 開發工作留在自己的電腦上。',
+        intro: '在同一個工作區設計、偵錯與測試 API，用集合管理請求，並從端點定義產生可分享的文件。',
         readDocs: '閱讀文件',
         preview: '本機請求預覽',
         workspace: '工作區',
@@ -55,12 +55,36 @@ export default {
         response: '回應',
         send: '傳送',
         headers: '標頭',
-        heading: '掌握自己的 API 開發流程。',
+        heading: '在同一個工作區開發 API',
+        available: '桌面工作區已提供',
         features: [
-            { title: '本機優先', body: '核心工作流程可離線使用，無須帳號。' },
-            { title: '重視隱私', body: '沒有遙測。專案資料只會在你授權後傳離裝置。' },
-            { title: '開放原始碼', body: '桌面版核心免費，採用 MIT 授權。' }
-        ]
+            { title: 'API 設計', body: '定義端點的方法、路徑、參數和回應範例，並整理至 API 集合。' },
+            { title: 'HTTP 請求偵錯', body: '切換環境、設定驗證，並在請求旁查看回應標頭與本文。' },
+            { title: '回應斷言與基本負載測試', body: '檢查狀態碼與回應內容，依指定的並行數執行基本負載測試。' },
+            { title: '自動產生 API 文件', body: '從端點定義、描述和回應範例產生獨立的 HTML 文件，方便分享。' }
+        ],
+        roadmap: '功能路線圖',
+        planned: [
+            { title: '自動化測試', body: '將 API 檢查組成可重複執行的測試套件，在不同環境中驗證 API 行為。' },
+            { title: 'Mock 服務', body: '依端點定義回傳範例回應，讓前後端在 API 實作完成前並行開發。' },
+            { title: '擷取流量並自動產生端點', body: '檢查擷取的 HTTP 流量，將選取的請求自動轉為集合中可編輯的端點。' },
+            {
+                title: '透過 MCP 連接 AI 工具',
+                body: '透過模型上下文協定（MCP）向 AI 用戶端提供 API 工具，工具呼叫受你授予的權限限制。'
+            }
+        ],
+        storageHeading: '選擇專案資料的存放方式',
+        storage: [
+            {
+                title: '本機儲存',
+                body: '核心桌面流程可在本機使用，無須帳號，桌面應用程式不收集遙測資料。專案檔案規劃支援存放於本機資料夾，也可由 iCloud Drive 或 OneDrive 同步。'
+            },
+            { title: '雲端伺服器 · 規劃中', body: '按需啟用雲端專案同步和團隊協作。專案資料只會在你授權後上傳。' },
+            { title: '自行部署伺服器 · 規劃中', body: '在自己的基礎設施上部署協作服務，自行管理存取權限和備份。' }
+        ],
+        openHeading: '完整開放原始碼，採用 MIT 授權',
+        openBody: 'Neowo 的原始碼公開，可依 MIT 授權條款檢視、修改及再散布。',
+        source: '查看原始碼'
     },
     download: {
         title: '下載 Neowo',

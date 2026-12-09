@@ -43,7 +43,7 @@ export default {
     home: {
         title: 'A local-first',
         accent: 'API workspace.',
-        intro: 'Send HTTP requests, inspect responses, and keep your API work on your own machine.',
+        intro: 'Design, debug, and test APIs in one workspace. Organize requests in collections and turn your endpoint definitions into shareable documentation.',
         readDocs: 'Read the docs',
         preview: 'Local request preview',
         workspace: 'Workspace',
@@ -54,15 +54,63 @@ export default {
         response: 'Response',
         send: 'Send',
         headers: 'Headers',
-        heading: 'Build APIs on your terms.',
+        heading: 'API development in one workspace',
+        available: 'Available in the desktop workbench',
         features: [
-            { title: 'Local at the core', body: 'Core workflows work offline and require no account.' },
             {
-                title: 'Privacy by design',
-                body: 'No telemetry. Project data leaves your device only with your permission.'
+                title: 'Design endpoints',
+                body: 'Define methods, paths, parameters, and example responses as you build your API collection.'
             },
-            { title: 'Open source', body: 'The desktop core is free and available under the MIT license.' }
-        ]
+            {
+                title: 'Debug HTTP requests',
+                body: 'Switch environments, configure authentication, and inspect response headers and bodies alongside your request.'
+            },
+            {
+                title: 'Check responses and run load tests',
+                body: 'Check status codes and response content, and run basic load tests with configurable concurrency.'
+            },
+            {
+                title: 'Generate API documentation',
+                body: 'Export endpoint descriptions and example responses as standalone HTML documentation.'
+            }
+        ],
+        roadmap: 'On the roadmap',
+        planned: [
+            {
+                title: 'Automated test suites',
+                body: 'Combine request checks into repeatable suites for validating API behavior across environments.'
+            },
+            {
+                title: 'Mock APIs',
+                body: 'Serve example responses from endpoint definitions so frontend and backend work can proceed independently.'
+            },
+            {
+                title: 'Capture traffic and generate endpoints',
+                body: 'Inspect captured HTTP traffic and turn selected requests into editable endpoints in a collection.'
+            },
+            {
+                title: 'Connect AI tools through MCP',
+                body: 'Let authorized AI clients discover and call API tools through Model Context Protocol (MCP), within the permissions you grant.'
+            }
+        ],
+        storageHeading: 'Choose where your projects live',
+        storage: [
+            {
+                title: 'Local storage',
+                body: 'Keep core desktop workflows on your device without an account or desktop telemetry. The planned project format uses local files that can live in folders synced by iCloud Drive or OneDrive.'
+            },
+            {
+                title: 'Hosted cloud · Planned',
+                body: 'Opt in to server-backed project sync and team collaboration. Project data is uploaded only with your authorization.'
+            },
+            {
+                title: 'Self-hosted server · Planned',
+                body: 'Run the collaboration server on your own infrastructure and manage access and backups yourself.'
+            }
+        ],
+        openHeading: 'Open source under the MIT License',
+        openBody: 'Neowo’s source code is public. Read, modify, and redistribute it under the MIT License.',
+        source: 'View source code'
     },
     download: {
         title: 'Download Neowo',
