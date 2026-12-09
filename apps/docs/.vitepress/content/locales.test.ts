@@ -4,9 +4,9 @@ import { locales, resolveSiteLocale } from './locales';
 describe('website language selection', () => {
     it('sorts all language codes alphabetically', () => {
         expect(locales.map(({ lang }) => lang)).toEqual([
+            'en-GB',
             'en-HK',
             'en-SG',
-            'en-UK',
             'en-US',
             'ja-JP',
             'ko-KR',
@@ -22,9 +22,9 @@ describe('website language selection', () => {
 
     it('uses the requested region name for every Hong Kong entry', () => {
         expect(locales.filter(({ lang }) => lang.endsWith('-HK')).map(({ region }) => region)).toEqual([
-            '香港特别行政区',
-            '香港特别行政区',
-            '香港特别行政区'
+            '香港特別行政區',
+            '香港特別行政區',
+            '香港特別行政區'
         ]);
     });
 
@@ -38,11 +38,13 @@ describe('website language selection', () => {
         [['zh-Hant-SG'], 'zh-TW'],
         [['yue-HK'], 'yue-HK'],
         [['yue-CN'], 'yue-CN'],
+        [['yue-Hans-CN'], 'yue-CN'],
+        [['yue-Hant-HK'], 'yue-HK'],
         [['yue'], 'yue-HK'],
         [['en-HK'], 'en-HK'],
         [['en-SG'], 'en-SG'],
-        [['en-GB', 'ja-JP'], 'en-UK'],
-        [['en-UK'], 'en-UK'],
+        [['en-GB', 'ja-JP'], 'en-GB'],
+        [['en-UK'], 'en-GB'],
         [['en-AU'], 'en-US'],
         [['ko'], 'ko-KR'],
         [['ms'], 'ms-MY'],

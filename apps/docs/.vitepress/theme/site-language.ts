@@ -27,7 +27,8 @@ export function redirectToPreferredLanguage(relativePath: string) {
     } catch {
         // Browser language negotiation can still run without storage.
     }
-    const preferred = locales.find(({ lang }) => lang === saved) ?? resolveSiteLocale(navigator.languages);
+    const savedTag = saved === 'en-UK' ? 'en-GB' : saved;
+    const preferred = locales.find(({ lang }) => lang === savedTag) ?? resolveSiteLocale(navigator.languages);
     if (preferred.key === 'root') return;
     const target = localeTarget(preferred, rootLocale, relativePath);
     if (target) location.replace(target + location.search + location.hash);

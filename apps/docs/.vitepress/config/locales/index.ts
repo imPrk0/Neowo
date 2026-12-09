@@ -2,10 +2,10 @@ import { locales } from '../../content/locales';
 import type { DefaultTheme, LocaleConfig } from 'vitepress';
 
 export default Object.fromEntries(
-    locales.map(({ key, languageTag, label, prefix, copy: { nav, docs, description } }) => [
+    locales.map(({ key, lang, label, prefix, copy: { nav, docs, description } }) => [
         key,
         {
-            lang: languageTag,
+            lang,
             label,
             description,
             themeConfig: {

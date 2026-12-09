@@ -21,7 +21,6 @@ function regionalLocale<const Tag extends string>(
     return {
         key: lang,
         lang,
-        languageTag: lang === 'en-UK' ? 'en-GB' : lang,
         label,
         region,
         flag: `i-circle-flags-${flag}`,
@@ -33,7 +32,6 @@ function regionalLocale<const Tag extends string>(
 export const rootLocale = {
     key: 'root',
     lang: 'en-US',
-    languageTag: 'en-US',
     label: 'English',
     region: 'United States',
     flag: 'i-circle-flags-us',
@@ -41,7 +39,7 @@ export const rootLocale = {
     copy: enUS
 } as const;
 
-const hongKong = '香港特别行政区';
+const hongKong = '香港特別行政區';
 const cantoneseChina = regionalLocale('yue-CN', '广东话', '中国', 'cn', yueCN);
 const cantoneseHongKong = regionalLocale('yue-HK', '廣東話', hongKong, 'hk', yueHK);
 const chineseChina = regionalLocale('zh-CN', '简体中文', '中国', 'cn', zhCN);
@@ -50,9 +48,9 @@ const chineseSingapore = regionalLocale('zh-SG', '简体中文', '新加坡', 's
 const chineseTaiwan = regionalLocale('zh-TW', '繁體中文', '台灣', 'tw', zhTW);
 
 export const locales = [
+    regionalLocale('en-GB', 'English', 'United Kingdom', 'gb', enInternational),
     regionalLocale('en-HK', 'English', hongKong, 'hk', enInternational),
     regionalLocale('en-SG', 'English', 'Singapore', 'sg', enInternational),
-    regionalLocale('en-UK', 'English', 'United Kingdom', 'gb', enInternational),
     rootLocale,
     regionalLocale('ja-JP', '日本語', '日本国', 'jp', jaJP),
     regionalLocale('ko-KR', '한국어', '대한민국', 'kr', koKR),
@@ -85,8 +83,7 @@ export function resolveSiteLocale(languages: readonly string[]): SiteLocale {
             if (region === 'CN') return cantoneseChina;
             return region === 'HK' || script === 'Hant' ? cantoneseHongKong : cantoneseChina;
         }
-        // Intl.Locale canonicalizes UK to GB. The site keeps en-UK as a route key.
-        const tag = locale.language === 'en' && region === 'GB' ? 'en-UK' : `${locale.language}-${region}`;
+        const tag = `${locale.language}-${region}`;
         const regionalMatch = locales.find(({ lang }) => lang === tag);
         if (regionalMatch) return regionalMatch;
         if (locale.language === 'en') return rootLocale;

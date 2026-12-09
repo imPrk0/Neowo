@@ -34,7 +34,7 @@ async function closePanel() {
         :aria-label="current.copy.docs.languages"
         @click="panel?.showModal()"
     >
-        <span :lang="current.languageTag">{{ current.label }}</span>
+        <span :lang="current.lang">{{ current.label }}</span>
         <span class="site-chevron" aria-hidden="true" />
     </button>
     <dialog ref="panel" class="language-panel" :aria-label="current.copy.docs.languages" @cancel.prevent="closePanel">
@@ -47,8 +47,8 @@ async function closePanel() {
                 <li v-for="{ locale, href } in options" :key="locale.key">
                     <a
                         :href="href"
-                        :lang="locale.languageTag"
-                        :hreflang="locale.languageTag"
+                        :lang="locale.lang"
+                        :hreflang="locale.lang"
                         :aria-current="locale.key === current.key ? 'true' : undefined"
                         @click="
                             rememberLanguage(locale);
@@ -58,7 +58,9 @@ async function closePanel() {
                         <span class="language-flag" :class="locale.flag" aria-hidden="true" />
                         <span class="language-option-label">
                             <strong>{{ locale.label }}</strong>
-                            <small>{{ locale.region }}</small>
+                            <small :lang="locale.lang === 'en-HK' ? 'zh-Hant-HK' : undefined">{{
+                                locale.region
+                            }}</small>
                         </span>
                     </a>
                 </li>

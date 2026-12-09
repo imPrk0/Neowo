@@ -40,12 +40,20 @@ export default defineConfigWithTheme<DefaultTheme.Config & { repositoryUrl?: str
     },
 
     transformPageData(page, { siteConfig }) {
-        if (page.relativePath === 'guide/local-request.md') {
-            const target: string = `${siteConfig.site.base}docs/local-request`;
-            page.frontmatter.head = [
-                ['meta', { 'http-equiv': 'refresh', content: `0; url=${target}` }],
-                ['meta', { name: 'robots', content: 'noindex' }]
-            ];
-        }
+        const { relativePath } = page;
+        if (relativePath !== 'guide/local-request.md' && !relativePath.startsWith('en-UK/')) return;
+
+        const targetPath =
+            relativePath === 'guide/local-request.md'
+                ? 'docs/local-request'
+                : relativePath
+                      .replace(/^en-UK\//, 'en-GB/')
+                      .replace(/(^|\/)index\.md$/, '$1')
+                      .replace(/\.md$/, '');
+        const target = `${siteConfig.site.base}${targetPath}`;
+        page.frontmatter.head = [
+            ['meta', { 'http-equiv': 'refresh', content: `0; url=${target}` }],
+            ['meta', { name: 'robots', content: 'noindex' }]
+        ];
     }
 });

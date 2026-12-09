@@ -15,8 +15,8 @@ html:has(.language-panel[open]) {
     inset: 0 0 auto;
     width: 100%;
     max-width: none;
-    height: 50dvh;
-    max-height: none;
+    --language-panel-max-height: 80dvh;
+    max-height: var(--language-panel-max-height);
     margin: 0;
     overflow: hidden;
     border: 0;
@@ -78,7 +78,7 @@ html:has(.language-panel[open]) {
 
 .language-panel-inner {
     max-width: 64rem;
-    height: 100%;
+    max-height: var(--language-panel-max-height);
     margin-inline: auto;
     padding: clamp(1rem, 4vw, 2rem);
     overflow-y: auto;
