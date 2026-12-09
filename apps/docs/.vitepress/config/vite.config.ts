@@ -9,7 +9,11 @@ import { presetIcons } from 'unocss';
 import UnoCSS from 'unocss/vite';
 import { locales } from '../content/locales';
 import circleFlags from './icons/circle-flags.json';
-import simpleIcons from './icons/simple-icons.json';
+import devicon from './icons/devicon.json';
+import flatColorIcons from './icons/flat-color-icons.json';
+import fontisto from './icons/fontisto.json';
+import selfhst from './icons/selfhst.json';
+import thesvgColor from './icons/thesvg-color.json';
 
 export default {
     plugins: [
@@ -17,7 +21,14 @@ export default {
             presets: [
                 presetIcons({
                     mode: 'bg',
-                    collections: { 'circle-flags': () => circleFlags, 'simple-icons': () => simpleIcons }
+                    collections: {
+                        'circle-flags': () => circleFlags,
+                        devicon: () => devicon,
+                        'flat-color-icons': () => flatColorIcons,
+                        fontisto: () => fontisto,
+                        selfhst: () => selfhst,
+                        'thesvg-color': () => thesvgColor
+                    }
                 })
             ],
             safelist: locales.map(({ flag }) => flag)

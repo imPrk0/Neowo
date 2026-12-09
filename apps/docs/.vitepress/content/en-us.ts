@@ -6,6 +6,7 @@ export default {
     nav: {
         home: 'Home',
         docs: 'Docs',
+        extensions: 'Extensions',
         about: 'About',
         privacy: 'Privacy',
         conduct: 'Code of Conduct',
@@ -71,9 +72,15 @@ export default {
         sourceBody: 'Follow the local request guide to start the desktop app and try it with a mock server.',
         sourceLink: 'Open the local setup guide'
     },
+    extensions: {
+        browser: 'Browser extensions',
+        ide: 'IDE extensions',
+        unavailable: 'Not yet available'
+    },
     sourcePolicy: 'Read the repository Code of Conduct',
     product: 'Product',
     footer: {
+        iconCredits: 'Icon credits',
         license: 'MIT License',
         features: 'Features',
         resources: 'Resources',

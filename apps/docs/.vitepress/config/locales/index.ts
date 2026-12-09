@@ -12,6 +12,8 @@ export default Object.fromEntries(
                 nav: [
                     { text: nav.home, link: `${prefix}/` },
                     { text: nav.docs, link: `${prefix}/docs/`, activeMatch: `^${prefix}/docs(?:/|$)` },
+                    { text: nav.extensions, link: `${prefix}/extensions` },
+                    { text: nav.about, link: `${prefix}/about` },
                     { text: nav.download, link: `${prefix}/download` }
                 ],
                 sidebar: {

@@ -7,6 +7,7 @@ import type { Appearance } from '../appearance';
 import { locales } from '../content/locales';
 import AppearanceToggle from './appearance-toggle.vue';
 import DownloadPage from './download-page.vue';
+import ExtensionsPage from './extensions-page.vue';
 import HomePage from './home-page.vue';
 import LanguagePicker from './language-picker.vue';
 
@@ -23,6 +24,7 @@ const relativePath = computed(() =>
 );
 const isHome = computed(() => frontmatter.value.layout === 'marketing-home');
 const isDownload = computed(() => frontmatter.value.layout === 'marketing-download');
+const isExtensions = computed(() => frontmatter.value.layout === 'marketing-extensions');
 const siteUrl = (path: string) => withBase(`${locale.value.prefix}/${path}`);
 const footerGroups = computed(() => {
     const { product, nav, docs, footer } = copy.value;
@@ -60,6 +62,7 @@ const footerGroups = computed(() => {
             title: footer.legal,
             links: [
                 { label: nav.privacy, href: siteUrl('privacy') },
+                { label: footer.iconCredits, href: withBase('/platform-icons.LICENSE.txt') },
                 ...(repository ? [{ label: footer.license, href: `${repository}/blob/HEAD/LICENSE` }] : [])
             ]
         }
@@ -77,11 +80,14 @@ const footerGroups = computed(() => {
                     Neowo
                 </a>
                 <nav class="site-nav" :aria-label="copy.product">
-                    <a :href="siteUrl('about')" :aria-current="relativePath === 'about' ? 'page' : undefined">
-                        {{ copy.nav.about }}
-                    </a>
                     <a :href="siteUrl('docs/')">
                         {{ copy.nav.docs }}
+                    </a>
+                    <a :href="siteUrl('extensions')" :aria-current="isExtensions ? 'page' : undefined">
+                        {{ copy.nav.extensions }}
+                    </a>
+                    <a :href="siteUrl('about')" :aria-current="relativePath === 'about' ? 'page' : undefined">
+                        {{ copy.nav.about }}
                     </a>
                 </nav>
                 <div class="site-controls">
@@ -105,6 +111,7 @@ const footerGroups = computed(() => {
                 :guide-url="siteUrl('docs/local-request')"
                 :repository-url="theme.repositoryUrl ?? null"
             />
+            <ExtensionsPage v-else-if="isExtensions" :title="copy.nav.extensions" :copy="copy.extensions" />
             <article v-else class="site-container site-prose vp-doc">
                 <Content />
                 <p v-if="relativePath === 'code-of-conduct' && theme.repositoryUrl">

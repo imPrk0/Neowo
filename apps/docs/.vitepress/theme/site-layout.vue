@@ -24,6 +24,7 @@ const appearance = useAppearance();
             v-if="
                 frontmatter.layout === 'marketing-home' ||
                 frontmatter.layout === 'marketing-download' ||
+                frontmatter.layout === 'marketing-extensions' ||
                 frontmatter.layout === 'marketing-page'
             "
             v-model:appearance="appearance"

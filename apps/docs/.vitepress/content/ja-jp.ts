@@ -8,6 +8,7 @@ export default {
     nav: {
         home: 'ホーム',
         docs: 'ドキュメント',
+        extensions: '拡張機能',
         about: 'Neowo について',
         privacy: 'プライバシー',
         conduct: '行動規範',
@@ -73,9 +74,15 @@ export default {
         sourceBody: 'ローカルリクエストのガイドに従ってアプリを起動し、モックサーバーで試せます。',
         sourceLink: 'ローカルセットアップガイドを開く'
     },
+    extensions: {
+        browser: 'ブラウザー拡張機能',
+        ide: 'IDE の拡張機能',
+        unavailable: '未公開'
+    },
     sourcePolicy: 'リポジトリの行動規範を読む',
     product: '製品',
     footer: {
+        iconCredits: 'アイコンの出典',
         license: 'MIT ライセンス',
         features: '機能',
         resources: 'リソース',

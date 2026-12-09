@@ -8,6 +8,7 @@ export default {
     nav: {
         home: '首页',
         docs: '文档',
+        extensions: '扩展',
         about: '关于',
         privacy: '隐私',
         conduct: '行为准则',
@@ -69,9 +70,15 @@ export default {
         sourceBody: '按照本地请求指南启动桌面应用，并通过模拟服务器试用。',
         sourceLink: '打开本地设置指南'
     },
+    extensions: {
+        browser: '浏览器扩展',
+        ide: 'IDE 扩展',
+        unavailable: '尚未发布'
+    },
     sourcePolicy: '阅读仓库中的完整行为准则',
     product: '产品',
     footer: {
+        iconCredits: '图标许可',
         license: 'MIT 许可证',
         features: '功能',
         resources: '资源',

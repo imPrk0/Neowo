@@ -635,6 +635,10 @@
     font-size: 3.25rem;
 }
 
+.download-platform-icon.i-fontisto-apple\?mask {
+    color: light-dark(#000, #fff);
+}
+
 .download-actions {
     display: grid;
     justify-items: center;

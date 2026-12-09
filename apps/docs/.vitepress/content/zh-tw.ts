@@ -8,6 +8,7 @@ export default {
     nav: {
         home: '首頁',
         docs: '文件',
+        extensions: '擴充功能',
         about: '關於',
         privacy: '隱私權',
         conduct: '行為準則',
@@ -69,9 +70,15 @@ export default {
         sourceBody: '依照本機請求指南啟動桌面應用程式，並透過模擬伺服器試用。',
         sourceLink: '開啟本機設定指南'
     },
+    extensions: {
+        browser: '瀏覽器擴充功能',
+        ide: 'IDE 擴充功能',
+        unavailable: '尚未發布'
+    },
     sourcePolicy: '閱讀儲存庫中的完整行為準則',
     product: '產品',
     footer: {
+        iconCredits: '圖示授權',
         license: 'MIT 授權',
         features: '功能',
         resources: '資源',

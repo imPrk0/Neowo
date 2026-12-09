@@ -4,9 +4,9 @@ import type { SiteCopy } from '../content/locales';
 
 const props = defineProps<{ copy: SiteCopy['download']; guideUrl: string; repositoryUrl: string | null }>();
 const platformIcons = {
-    macOS: 'i-simple-icons-apple?mask',
-    Windows: 'i-simple-icons-windows?mask',
-    Linux: 'i-simple-icons-linux?mask'
+    macOS: 'i-fontisto-apple?mask',
+    Windows: null,
+    Linux: 'i-flat-color-icons-linux'
 } as const;
 const platformNames = ['macOS', 'Windows', 'Linux'] as const;
 const selected = ref<(typeof platformNames)[number]>('macOS');
@@ -39,7 +39,12 @@ const downloadOptions = computed(() =>
                 </label>
             </fieldset>
             <section class="site-card download-card" aria-labelledby="platform-heading" aria-live="polite">
-                <span class="download-platform-icon" :class="platformIcons[selected]" aria-hidden="true" />
+                <span
+                    v-if="platformIcons[selected]"
+                    class="download-platform-icon"
+                    :class="platformIcons[selected]"
+                    aria-hidden="true"
+                />
                 <h2 id="platform-heading">{{ selected }}</h2>
                 <div class="download-actions" :class="{ 'download-actions-row': selected === 'Linux' }">
                     <component
